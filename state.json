@@ -58,6 +58,7 @@
     "due_at": "2026-12-04T23:59:00+00:00",
     "name": "SQL Bonus Lab",
     "notified_thresholds": [
+      24,
       48
     ]
   },
@@ -91,12 +92,6 @@
       24,
       48
     ]
-  },
-  "event-assignment-2625551": {
-    "course": "MATH_O 116 001 2026W1",
-    "due_at": "2026-12-07T23:59:00+00:00",
-    "name": "Assignment #9",
-    "notified_thresholds": []
   },
   "event-assignment-override-523157": {
     "course": "COSC_O 305 101 2026W1",
